@@ -1,0 +1,2 @@
+# This file ensures the memory directory is tracked by git
+# Memory files will be generated here during execution
